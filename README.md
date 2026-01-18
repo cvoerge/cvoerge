@@ -1,5 +1,8 @@
-## Hi there 👋
+## Greetings!
 
+My name is Carter Voerge, and I am a student at the University of San Diego. I am embarking on a journey to automate as many aspects of my life as possible.
+
+Here to learn and enjoy.
 <!--
 **cvoerge/cvoerge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
